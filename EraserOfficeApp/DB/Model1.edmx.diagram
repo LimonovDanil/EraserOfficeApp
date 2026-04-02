@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a0012950a52e42ffb246f51088b62aef" Name="Diagram1">
+        <EntityTypeShape EntityType="EraserOfficeModel.Clients" Width="1.5" PointX="5.25" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="EraserOfficeModel.OrderDetails" Width="1.5" PointX="9.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="EraserOfficeModel.Orders" Width="1.5" PointX="7.5" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="EraserOfficeModel.Products" Width="1.5" PointX="7.5" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="EraserOfficeModel.Roles" Width="1.5" PointX="0.75" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="EraserOfficeModel.ServiceOrders" Width="1.5" PointX="12.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="EraserOfficeModel.Services" Width="1.5" PointX="10.5" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EraserOfficeModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EraserOfficeModel.Users" Width="1.5" PointX="3" PointY="2.75" IsExpanded="true" />
+        <AssociationConnector Association="EraserOfficeModel.FK_Clients_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="EraserOfficeModel.FK_Orders_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="EraserOfficeModel.FK_OrderDetails_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="EraserOfficeModel.FK_OrderDetails_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="EraserOfficeModel.FK_ServiceOrders_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="EraserOfficeModel.FK_Users_Roles" ManuallyRouted="false" />
+        <AssociationConnector Association="EraserOfficeModel.FK_ServiceOrders_Services" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
